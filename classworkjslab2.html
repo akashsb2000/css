@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script language="javascript" type="text/javascript">
+    let contact1={Name:"Akash", Phone:"6282866099",Email:"akashsureshbalamma@gamil.com",
+    getInfo: function() {
+       return `Name: ${this.Name}, Phone: ${this.Phone}, Email: ${this.Email}`;
+    }
+    };
+    function printcontactinfo (contact){
+    console.log(contact.getInfo());
+    }
+    let contact2={ Name: "Ullas", Phone:"9074933723" , Email:"Ullasv@gmail.com",
+        getInfo:function(){
+            return `Name: ${this.Name},Phone: ${this.Phone}, Email: ${this.Email}`;
+        }
+    }
+    printcontactinfo(contact1);
+    printcontactinfo(contact2);
+    </script>
+</body>
+</html>
